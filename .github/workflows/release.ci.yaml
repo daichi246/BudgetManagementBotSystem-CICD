@@ -1,0 +1,4 @@
+name: release CI
+on:
+  push: #リリースブランチに対してpushしたら自動ビルドしてイメージをGitHub Container Registoryにリリースする
+    branches: [release/*]
