@@ -1,0 +1,17 @@
+name: Example CI
+on:
+  pull_request: 
+    branches: [develop] 
+  
+jobs: #dockerのイメージのビルド
+  build:
+    runs-on: ubuntu 22.04
+    steps:
+      - uses: actions/checkout@v #234567
+      - 
+
+jobs: #例ベーステスト
+jobs: #テストカバレッジ率の測定
+jobs: #ミューテーションテスト
+jobs: #依存関係テスト
+jobs: #脆弱性チェック
