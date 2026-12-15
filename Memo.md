@@ -1,2 +1,2 @@
-ghcrにpushするイメージについて
-github tokenをsecretに登録しないといけない
+ghcrにpushするイメージについて,本番環境のdockerfileのイメージ。releaseでのpushですべてのテストが完了した時にビルドする
+
