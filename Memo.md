@@ -1,1 +1,2 @@
 ghcrにpushするイメージについて
+github tokenをsecretに登録しないといけない
